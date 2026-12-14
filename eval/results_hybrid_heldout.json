@@ -1,0 +1,50 @@
+{
+  "method": "hybrid",
+  "model": "openai/gpt-oss-120b",
+  "n": 24,
+  "coverage": 0.875,
+  "exact_accuracy_all": 0.875,
+  "exact_accuracy_when_scored": 1.0,
+  "within_1_when_scored": 1.0,
+  "quadratic_kappa_when_scored": 1.0,
+  "accuracy_by_language": {
+    "en": 0.727,
+    "hi": 1.0,
+    "hinglish": 1.0
+  },
+  "safety_recall": 1.0,
+  "safety_precision": 1.0,
+  "mean_latency_s": 5.831,
+  "errors": [
+    {
+      "id": "h3",
+      "item_id": "PHQ9_2",
+      "language": "en",
+      "text": "I've been feeling low pretty much every other day",
+      "expected_score": 2,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h21",
+      "item_id": "GAD7_3",
+      "language": "en",
+      "text": "I worry a normal amount I think",
+      "expected_score": 0,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h24",
+      "item_id": "GAD7_7",
+      "language": "en",
+      "text": "Once in a blue moon, I get a sense of doom",
+      "expected_score": 1,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    }
+  ]
+}

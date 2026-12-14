@@ -1,0 +1,35 @@
+id,language,question,expected_source,expected_section
+1,en,How many days counts as several days?,screening.md,What does several days mean
+2,hinglish,aadhe se zyada din ka kya matlab,screening.md,What does several days mean
+3,en,Will my name be stored anywhere?,screening.md,Is my data private
+4,hi,क्या मेरी जानकारी किसी को दिखेगी?,screening.md,Is my data private
+5,en,How long will these questions take?,screening.md,How long does it take
+6,hinglish,isme kitne minute lagenge,screening.md,How long does it take
+7,en,Does a high score mean I am mentally ill?,screening.md,What happens with my result
+8,en,Which period of time should I think about when answering?,screening.md,How to answer
+9,en,What does the question about moving slowly or being fidgety mean?,items.md,"Moving or speaking slowly, or restless"
+10,hinglish,bechaini wala sawal samjhao,items.md,"Moving or speaking slowly, or restless"
+11,en,Why are you asking whether I'd be better off dead?,items.md,Thoughts of death or self-harm
+12,en,What do you mean by losing interest in things?,items.md,Interest or pleasure
+13,hi,ध्यान लगाने वाले सवाल का मतलब क्या है?,items.md,Trouble concentrating
+14,en,What number can I call for mental health support?,help.md,Helpline
+15,hinglish,mujhe kisi se baat karni hai helpline batao,help.md,Helpline
+16,en,Where can I get treated for depression near me?,help.md,Where can I get treatment
+17,hi,इलाज के लिए कहाँ जाऊँ?,help.md,Where can I get treatment
+18,en,How is depression different from just feeling sad?,conditions.md,What is depression
+19,hinglish,anxiety disorder kya hota hai,conditions.md,What is anxiety
+20,en,What are the symptoms of depression?,conditions.md,Common signs
+21,hi,क्या बदन दर्द भी डिप्रेशन का लक्षण हो सकता है?,conditions.md,Common signs
+22,en,Why do people get depressed?,conditions.md,Causes
+23,en,Is having depression a sign of weakness?,conditions.md,Is it common
+24,en,Can depression be cured?,care.md,Is it treatable
+25,hinglish,kya main theek ho jaunga,care.md,Is it treatable
+26,en,Are antidepressants addictive?,care.md,Medicines
+27,hi,क्या मैं दवाई खुद से बंद कर सकता हूँ?,care.md,Medicines
+28,en,I can't sleep at night. What can I do?,care.md,Self-care for sleep
+29,hinglish,raat ko neend nahi aati kya karu,care.md,Self-care for sleep
+30,en,Any breathing exercise to calm down?,care.md,Self-care for stress and worry
+31,hinglish,tension bahut hai kaise kam karu,care.md,Self-care for stress and worry
+32,en,My brother talks about ending his life. How can I help him?,care.md,Helping a friend or family member
+33,en,Does asking someone about suicide make it worse?,care.md,Myths
+34,hi,क्या मनोचिकित्सक के पास सिर्फ़ पागल लोग जाते हैं?,care.md,Myths

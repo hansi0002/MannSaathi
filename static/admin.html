@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MannSaathi: research dashboard</title>
+  <link rel="stylesheet" href="/static/style.css?v=8">
+</head>
+<body>
+  <main class="dash">
+    <header class="dash-top">
+      <div class="brand" style="margin:0"><span class="brand-mark" aria-hidden="true">म</span>MannSaathi research dashboard</div>
+      <div class="row" style="margin:0">
+        <a id="exp1" href="#" download><button class="btn" type="button">Download sessions (CSV)</button></a>
+        <a id="exp2" href="#" download><button class="btn" type="button">Download all answers (CSV)</button></a>
+      </div>
+    </header>
+
+    <div id="app">
+      <nav class="tabs" role="tablist">
+        <button class="tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+        <button class="tab" role="tab" data-tab="sessions" aria-selected="false">Sessions</button>
+        <button class="tab" role="tab" data-tab="trends" aria-selected="false">Participant trends</button>
+        <button class="tab" role="tab" data-tab="kb" aria-selected="false">Knowledge base</button>
+      </nav>
+
+      <!-- overview -->
+      <section data-panel="overview">
+        <div class="stats" id="stats"></div>
+        <div class="grid2">
+          <div class="panel chart"><h2>Depression levels</h2><p class="sub">People who finished the full check-up (PHQ-9)</p><div id="phqChart"></div></div>
+          <div class="panel chart"><h2>Anxiety levels</h2><p class="sub">People who finished the full check-up (GAD-7)</p><div id="gadChart"></div></div>
+        </div>
+      </section>
+
+      <!-- sessions -->
+      <section data-panel="sessions" class="hidden">
+        <div class="panel">
+          <h2>All sessions</h2>
+          <p class="sub">Click a session to read the conversation.</p>
+          <div style="overflow-x:auto"><table id="table"></table></div>
+        </div>
+        <div class="panel hidden" id="detail"></div>
+      </section>
+
+      <!-- trends -->
+      <section data-panel="trends" class="hidden">
+        <div class="panel">
+          <h2>How one participant is doing over time</h2>
+          <p class="sub">Type or pick the participant code they used. Capital letters don't matter.</p>
+          <p class="muted" id="codeHint"></p>
+          <div class="row">
+            <input id="pcode" list="codes" placeholder="Participant code, e.g. P-001" aria-label="Participant code" autocomplete="off">
+            <datalist id="codes"></datalist>
+            <select id="pmode" aria-label="Check-up type"><option value="quick">Daily check-ins</option><option value="full">Full check-ups</option></select>
+            <button id="trendBtn" class="btn btn-primary">Show</button>
+          </div>
+          <div class="grid2" id="trend"></div>
+        </div>
+      </section>
+
+      <!-- knowledge base -->
+      <section data-panel="kb" class="hidden">
+        <div class="grid2">
+          <div class="panel">
+            <h2>Documents</h2>
+            <p class="sub">The assistant answers participants' questions only from these documents.</p>
+            <div class="row">
+              <input type="file" id="kbFile" accept=".md,.txt,.pdf" aria-label="Choose a PDF, Markdown or text file">
+              <button id="kbUpload" class="btn btn-primary">Add document</button>
+            </div>
+            <p class="muted" id="kbMsg"></p>
+            <table id="kbDocs"></table>
+          </div>
+          <div class="panel">
+            <h2>Try a question</h2>
+            <p class="sub">See how the assistant would answer a participant.</p>
+            <div class="row">
+              <input id="kbQ" placeholder="e.g. raat ko neend nahi aati kya karu" aria-label="Question">
+              <button id="kbAsk" class="btn btn-primary">Ask</button>
+            </div>
+            <div id="kbOut"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div class="tip hidden" id="tip"></div>
+  <script src="/static/admin.js?v=8"></script>
+</body>
+</html>

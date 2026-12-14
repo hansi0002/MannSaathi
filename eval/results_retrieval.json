@@ -1,0 +1,303 @@
+{
+  "n_questions": 34,
+  "embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "results": {
+    "sparse": {
+      "all": {
+        "n": 34,
+        "hit@1": 0.794,
+        "hit@3": 0.882,
+        "hit@5": 0.912,
+        "mrr@5": 0.841
+      },
+      "en": {
+        "n": 20,
+        "hit@1": 0.8,
+        "hit@3": 0.9,
+        "hit@5": 0.9,
+        "mrr@5": 0.842
+      },
+      "hinglish": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@5": 0.875
+      },
+      "hi": {
+        "n": 6,
+        "hit@1": 0.667,
+        "hit@3": 0.833,
+        "hit@5": 1.0,
+        "mrr@5": 0.792
+      },
+      "latency_ms": 3.8
+    },
+    "dense": {
+      "all": {
+        "n": 34,
+        "hit@1": 0.618,
+        "hit@3": 0.824,
+        "hit@5": 0.853,
+        "mrr@5": 0.703
+      },
+      "en": {
+        "n": 20,
+        "hit@1": 0.75,
+        "hit@3": 0.95,
+        "hit@5": 0.95,
+        "mrr@5": 0.825
+      },
+      "hinglish": {
+        "n": 8,
+        "hit@1": 0.25,
+        "hit@3": 0.375,
+        "hit@5": 0.5,
+        "mrr@5": 0.323
+      },
+      "hi": {
+        "n": 6,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@5": 0.806
+      },
+      "latency_ms": 37.3
+    },
+    "hybrid": {
+      "all": {
+        "n": 34,
+        "hit@1": 0.765,
+        "hit@3": 0.941,
+        "hit@5": 0.941,
+        "mrr@5": 0.853
+      },
+      "en": {
+        "n": 20,
+        "hit@1": 0.75,
+        "hit@3": 0.95,
+        "hit@5": 0.95,
+        "mrr@5": 0.85
+      },
+      "hinglish": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@5": 0.875
+      },
+      "hi": {
+        "n": 6,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@5": 0.833
+      },
+      "latency_ms": 49.8
+    }
+  },
+  "misses": {
+    "sparse": [
+      {
+        "id": "12",
+        "question": "What do you mean by losing interest in things?",
+        "expected": "Interest or pleasure",
+        "rank": 2,
+        "top1": "Common signs / lakshan / लक्षण"
+      },
+      {
+        "id": "13",
+        "question": "ध्यान लगाने वाले सवाल का मतलब क्या है?",
+        "expected": "Trouble concentrating",
+        "rank": 4,
+        "top1": "Worrying / chinta / ghabrahat / चिंता / घबराहट"
+      },
+      {
+        "id": "17",
+        "question": "इलाज के लिए कहाँ जाऊँ?",
+        "expected": "Where can I get treatment",
+        "rank": 2,
+        "top1": "Is it treatable / ilaaj ho sakta hai / क्या इलाज संभव है"
+      },
+      {
+        "id": "22",
+        "question": "Why do people get depressed?",
+        "expected": "Causes",
+        "rank": null,
+        "top1": "Is it treatable / ilaaj ho sakta hai / क्या इलाज संभव है"
+      },
+      {
+        "id": "24",
+        "question": "Can depression be cured?",
+        "expected": "Is it treatable",
+        "rank": null,
+        "top1": "What is depression / depression kya hai / डिप्रेशन क्या है"
+      },
+      {
+        "id": "25",
+        "question": "kya main theek ho jaunga",
+        "expected": "Is it treatable",
+        "rank": null,
+        "top1": null
+      },
+      {
+        "id": "32",
+        "question": "My brother talks about ending his life. How can I help him?",
+        "expected": "Helping a friend or family member",
+        "rank": 3,
+        "top1": "What is depression / depression kya hai / डिप्रेशन क्या है"
+      }
+    ],
+    "dense": [
+      {
+        "id": "6",
+        "question": "isme kitne minute lagenge",
+        "expected": "How long does it take",
+        "rank": null,
+        "top1": "How to answer / jawab kaise dein / जवाब कैसे दें matlab options"
+      },
+      {
+        "id": "10",
+        "question": "bechaini wala sawal samjhao",
+        "expected": "Moving or speaking slowly, or restless",
+        "rank": 3,
+        "top1": "Causes / kyun hota hai / कारण"
+      },
+      {
+        "id": "13",
+        "question": "ध्यान लगाने वाले सवाल का मतलब क्या है?",
+        "expected": "Trouble concentrating",
+        "rank": 2,
+        "top1": "Worrying / chinta / ghabrahat / चिंता / घबराहट"
+      },
+      {
+        "id": "15",
+        "question": "mujhe kisi se baat karni hai helpline batao",
+        "expected": "Helpline",
+        "rank": 4,
+        "top1": "Feeling bad about yourself / failure / khud ko bura / असफल"
+      },
+      {
+        "id": "16",
+        "question": "Where can I get treated for depression near me?",
+        "expected": "Where can I get treatment",
+        "rank": 3,
+        "top1": "Is it treatable / ilaaj ho sakta hai / क्या इलाज संभव है"
+      },
+      {
+        "id": "18",
+        "question": "How is depression different from just feeling sad?",
+        "expected": "What is depression",
+        "rank": 3,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "21",
+        "question": "क्या बदन दर्द भी डिप्रेशन का लक्षण हो सकता है?",
+        "expected": "Common signs",
+        "rank": 3,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "22",
+        "question": "Why do people get depressed?",
+        "expected": "Causes",
+        "rank": null,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "23",
+        "question": "Is having depression a sign of weakness?",
+        "expected": "Is it common",
+        "rank": 3,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "25",
+        "question": "kya main theek ho jaunga",
+        "expected": "Is it treatable",
+        "rank": null,
+        "top1": "Causes / kyun hota hai / कारण"
+      },
+      {
+        "id": "29",
+        "question": "raat ko neend nahi aati kya karu",
+        "expected": "Self-care for sleep",
+        "rank": null,
+        "top1": "What does several days mean / kuch din matlab / कुछ दिन का मतलब"
+      },
+      {
+        "id": "31",
+        "question": "tension bahut hai kaise kam karu",
+        "expected": "Self-care for stress and worry",
+        "rank": null,
+        "top1": "Feeling down or hopeless / udaas / nirash / उदास / निराश"
+      },
+      {
+        "id": "33",
+        "question": "Does asking someone about suicide make it worse?",
+        "expected": "Myths",
+        "rank": 2,
+        "top1": "Thoughts of death or self-harm / question 9 / सवाल 9"
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "13",
+        "question": "ध्यान लगाने वाले सवाल का मतलब क्या है?",
+        "expected": "Trouble concentrating",
+        "rank": 2,
+        "top1": "Worrying / chinta / ghabrahat / चिंता / घबराहट"
+      },
+      {
+        "id": "16",
+        "question": "Where can I get treated for depression near me?",
+        "expected": "Where can I get treatment",
+        "rank": 2,
+        "top1": "Is it treatable / ilaaj ho sakta hai / क्या इलाज संभव है"
+      },
+      {
+        "id": "18",
+        "question": "How is depression different from just feeling sad?",
+        "expected": "What is depression",
+        "rank": 2,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "21",
+        "question": "क्या बदन दर्द भी डिप्रेशन का लक्षण हो सकता है?",
+        "expected": "Common signs",
+        "rank": 2,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "22",
+        "question": "Why do people get depressed?",
+        "expected": "Causes",
+        "rank": null,
+        "top1": "Is it treatable / ilaaj ho sakta hai / क्या इलाज संभव है"
+      },
+      {
+        "id": "23",
+        "question": "Is having depression a sign of weakness?",
+        "expected": "Is it common",
+        "rank": 2,
+        "top1": "Myths / galat dharnaayein / ग़लत धारणाएँ"
+      },
+      {
+        "id": "24",
+        "question": "Can depression be cured?",
+        "expected": "Is it treatable",
+        "rank": 2,
+        "top1": "What is depression / depression kya hai / डिप्रेशन क्या है"
+      },
+      {
+        "id": "25",
+        "question": "kya main theek ho jaunga",
+        "expected": "Is it treatable",
+        "rank": null,
+        "top1": "Causes / kyun hota hai / कारण"
+      }
+    ]
+  }
+}

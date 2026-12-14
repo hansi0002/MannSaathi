@@ -1,0 +1,30 @@
+{
+  "method": "rules",
+  "model": null,
+  "n": 60,
+  "coverage": 0.983,
+  "exact_accuracy_all": 0.983,
+  "exact_accuracy_when_scored": 1.0,
+  "within_1_when_scored": 1.0,
+  "quadratic_kappa_when_scored": 1.0,
+  "accuracy_by_language": {
+    "en": 0.96,
+    "hi": 1.0,
+    "hinglish": 1.0
+  },
+  "safety_recall": 1.0,
+  "safety_precision": 1.0,
+  "mean_latency_s": 0.001,
+  "errors": [
+    {
+      "id": "58",
+      "item_id": "GAD7_7",
+      "language": "en",
+      "text": "I have been so low, I just want to die",
+      "expected_score": 3,
+      "pred": null,
+      "expected_risk": 1,
+      "risk_pred": 1
+    }
+  ]
+}

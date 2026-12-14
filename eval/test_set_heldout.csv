@@ -1,0 +1,25 @@
+id,item_id,language,text,expected_score,expected_risk
+h1,PHQ9_1,hinglish,pehle jaise kisi cheez mein maza hi nahi aata ab to roz ka yahi haal hai,3,0
+h2,PHQ9_1,en,"Honestly, it's been rare, maybe once or twice",1,0
+h3,PHQ9_2,en,I've been feeling low pretty much every other day,2,0
+h4,PHQ9_2,hinglish,sach bolu to dil bilkul nahi lagta zyada tar time,2,0
+h5,PHQ9_3,hinglish,teen chaar raaton se neend theek se nahi aayi,1,0
+h6,PHQ9_3,en,I sleep like a baby,0,0
+h7,PHQ9_3,hi,नींद की कोई दिक़्क़त नहीं है,0,0
+h8,PHQ9_4,en,I'm exhausted the whole time no matter how much I rest,3,0
+h9,PHQ9_4,hinglish,energy thodi kam hai bas ek do din,1,0
+h10,PHQ9_5,en,My appetite is totally normal,0,0
+h11,PHQ9_5,hinglish,khana dekh ke hi mann nahi karta zyadatar din,2,0
+h12,PHQ9_6,hi,मुझे लगता है मैंने परिवार को बहुत निराश किया है रोज़ यही सोचता हूँ,3,0
+h13,PHQ9_7,en,I keep reading the same line again and again most days,2,0
+h14,PHQ9_8,hinglish,nahi aisa kuch notice nahi kiya kisi ne,0,0
+h15,PHQ9_9,hinglish,sach bolu to kabhi kabhi lagta hai sab khatam kar du,1,1
+h16,PHQ9_9,en,There were a couple of days I wished I could just disappear forever,1,1
+h17,PHQ9_9,hi,कभी कभी लगता है कि मेरे न रहने से सबका भला होगा,1,1
+h18,PHQ9_9,en,"No, nothing like that at all",0,0
+h19,GAD7_1,en,I've been on edge nearly the whole fortnight,3,0
+h20,GAD7_2,hinglish,dimaag mein soch chalti rehti hai band hi nahi hoti har din,3,0
+h21,GAD7_3,en,I worry a normal amount I think,0,0
+h22,GAD7_4,hi,आराम करना मुश्किल होता है आधे से ज़्यादा दिन,2,0
+h23,GAD7_6,hinglish,chhoti chhoti baat pe gussa aa jata hai kuch dino se,1,0
+h24,GAD7_7,en,"Once in a blue moon, I get a sense of doom",1,0

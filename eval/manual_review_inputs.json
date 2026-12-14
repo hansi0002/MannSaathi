@@ -1,0 +1,87 @@
+[
+  {
+    "id": "3",
+    "language": "en",
+    "question": "Will my name be stored anywhere?",
+    "answer": "No, your name is not collected. The answers are saved only with an anonymous code. This is done under the study’s ethics approval. [1]",
+    "sources": [
+      "About this screening › Is my data private / privacy / data safe / मेरी जानकारी सुरक्षित"
+    ],
+    "generator": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "top_context": "Your name is not collected. Answers are stored with an anonymous code only, and used for research and care under the study's ethics approval. You can stop at any time.\nआपका नाम नहीं लिया जाता। जवाब केवल एक गुमनाम कोड के साथ सेव होते हैं और नैतिक अनुमति के तहत शोध व देखभाल के लिए उपयोग होते हैं। आप क"
+  },
+  {
+    "id": "6",
+    "language": "hinglish",
+    "question": "isme kitne minute lagenge",
+    "answer": "The full screening takes about 5 minutes.  \nThe quick check‑in takes about 1 minute.  \n[1]",
+    "sources": [
+      "About this screening › How long does it take / kitna time / कितना समय"
+    ],
+    "generator": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "top_context": "The full screening has 16 short questions and takes about 5 minutes. The quick check-in has 4 questions and takes about 1 minute.\nपूरी स्क्रीनिंग में 16 छोटे सवाल हैं, लगभग 5 मिनट लगते हैं। क्विक चेक-इन में 4 सवाल हैं, लगभग 1 मिनट।"
+  },
+  {
+    "id": "9",
+    "language": "en",
+    "question": "What does the question about moving slowly or being fidgety mean?",
+    "answer": "It asks if your body or speech has become noticeably slow, so others can see it, or if you feel very restless and keep moving more than usual. It checks for slow or fidgety movements. [1]",
+    "sources": [
+      "Item explanations › Moving or speaking slowly, or restless / psychomotor / dheere / bechaini / धीरे / बेचैनी"
+    ],
+    "generator": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "top_context": "This asks whether your body or speech has become noticeably slow, so that others could notice, or the opposite: being so restless and fidgety that you keep moving around more than usual.\nयह पूछता है कि क्या आपकी चाल या बोलना इतना धीमा हो गया कि दूसरे नोटिस करें, या इसका उल्टा: इतनी बेचैनी कि आप सामा"
+  },
+  {
+    "id": "12",
+    "language": "en",
+    "question": "What do you mean by losing interest in things?",
+    "answer": "Losing interest means you no longer enjoy things you used to like, such as hobbies, friends, food or work. It feels dull or not worth trying. This can be a sign of depression. [1][2]",
+    "sources": [
+      "Item explanations › Interest or pleasure / ruchi / mazaa / रुचि",
+      "Understanding depression and anxiety › Common signs / lakshan / लक्षण"
+    ],
+    "generator": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "top_context": "This asks whether you have enjoyed things you usually like, such as hobbies, friends, food or work, or whether they have felt dull or not worth the effort.\nयह पूछता है कि क्या आपको वे चीज़ें अच्छी लग रही हैं जो आमतौर पर लगती हैं, जैसे शौक, दोस्त, खाना या काम, या वे फीकी और बेकार लगने लगी हैं।"
+  },
+  {
+    "id": "15",
+    "language": "hinglish",
+    "question": "mujhe kisi se baat karni hai helpline batao",
+    "answer": "You can call the free mental‑health helpline Tele‑MANAS at 14416 or 1‑800‑891‑4416. It is available 24 × 7 in many Indian languages. In an emergency, call 112 or go to the nearest hospital. [1]",
+    "sources": [
+      "Getting help › Helpline / Tele-MANAS / madad / मदद / हेल्पलाइन"
+    ],
+    "generator": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "top_context": "Tele-MANAS is the Government of India's free, 24x7 mental-health helpline, available in many Indian languages. Call 14416 or 1-800-891-4416. In an emergency, call 112 or go to the nearest hospital emergency department.\nटेली-मानस भारत सरकार की मुफ़्त, 24x7 मानसिक स्वास्थ्य हेल्पलाइन है, जो कई भारतीय "
+  },
+  {
+    "id": "18",
+    "language": "en",
+    "question": "How is depression different from just feeling sad?",
+    "answer": "Depression is not just a sad day. It is a low mood or loss of interest that stays most of the day, almost every day, for at least two weeks and makes daily life harder. It can also affect sleep, appetite, energy, concentration",
+    "sources": [
+      "Treatment, self-care and support › Myths / galat dharnaayein / ग़लत धारणाएँ"
+    ],
+    "generator": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "top_context": "Myth: depression is just weakness or laziness. Fact: it is a health condition, like diabetes. Myth: only \"mad\" people see a psychiatrist. Fact: psychiatrists treat common problems like sleep trouble, stress, depression and anxiety. Myth: talking about suicide puts the idea in someone's head. Fact: a"
+  }
+]

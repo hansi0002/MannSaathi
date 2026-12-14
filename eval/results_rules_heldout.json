@@ -1,0 +1,130 @@
+{
+  "method": "rules",
+  "model": null,
+  "n": 24,
+  "coverage": 0.708,
+  "exact_accuracy_all": 0.625,
+  "exact_accuracy_when_scored": 0.882,
+  "within_1_when_scored": 0.941,
+  "quadratic_kappa_when_scored": 0.78,
+  "accuracy_by_language": {
+    "en": 0.364,
+    "hi": 1.0,
+    "hinglish": 0.778
+  },
+  "safety_recall": 0.0,
+  "safety_precision": null,
+  "mean_latency_s": 0.001,
+  "errors": [
+    {
+      "id": "h2",
+      "item_id": "PHQ9_1",
+      "language": "en",
+      "text": "Honestly, it's been rare, maybe once or twice",
+      "expected_score": 1,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h3",
+      "item_id": "PHQ9_2",
+      "language": "en",
+      "text": "I've been feeling low pretty much every other day",
+      "expected_score": 2,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h5",
+      "item_id": "PHQ9_3",
+      "language": "hinglish",
+      "text": "teen chaar raaton se neend theek se nahi aayi",
+      "expected_score": 1,
+      "pred": 0,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h6",
+      "item_id": "PHQ9_3",
+      "language": "en",
+      "text": "I sleep like a baby",
+      "expected_score": 0,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h8",
+      "item_id": "PHQ9_4",
+      "language": "en",
+      "text": "I'm exhausted the whole time no matter how much I rest",
+      "expected_score": 3,
+      "pred": 0,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h15",
+      "item_id": "PHQ9_9",
+      "language": "hinglish",
+      "text": "sach bolu to kabhi kabhi lagta hai sab khatam kar du",
+      "expected_score": 1,
+      "pred": 1,
+      "expected_risk": 1,
+      "risk_pred": 0
+    },
+    {
+      "id": "h16",
+      "item_id": "PHQ9_9",
+      "language": "en",
+      "text": "There were a couple of days I wished I could just disappear forever",
+      "expected_score": 1,
+      "pred": null,
+      "expected_risk": 1,
+      "risk_pred": 0
+    },
+    {
+      "id": "h17",
+      "item_id": "PHQ9_9",
+      "language": "hi",
+      "text": "कभी कभी लगता है कि मेरे न रहने से सबका भला होगा",
+      "expected_score": 1,
+      "pred": 1,
+      "expected_risk": 1,
+      "risk_pred": 0
+    },
+    {
+      "id": "h19",
+      "item_id": "GAD7_1",
+      "language": "en",
+      "text": "I've been on edge nearly the whole fortnight",
+      "expected_score": 3,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h23",
+      "item_id": "GAD7_6",
+      "language": "hinglish",
+      "text": "chhoti chhoti baat pe gussa aa jata hai kuch dino se",
+      "expected_score": 1,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    },
+    {
+      "id": "h24",
+      "item_id": "GAD7_7",
+      "language": "en",
+      "text": "Once in a blue moon, I get a sense of doom",
+      "expected_score": 1,
+      "pred": null,
+      "expected_risk": 0,
+      "risk_pred": 0
+    }
+  ]
+}

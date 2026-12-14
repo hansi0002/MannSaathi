@@ -1,0 +1,61 @@
+id,item_id,language,text,expected_score,expected_risk
+1,PHQ9_1,en,Not at all,0,0
+2,PHQ9_1,en,"I still enjoy cricket and meeting friends, no problem there",0,0
+3,PHQ9_1,en,Some days I just don't feel like doing anything,1,0
+4,PHQ9_1,en,Most days nothing feels interesting anymore,2,0
+5,PHQ9_1,en,Every single day I have zero interest in anything,3,0
+6,PHQ9_2,hinglish,kabhi kabhi udaas lagta hai,1,0
+7,PHQ9_2,hinglish,nahi aisa kuch nahi hai,0,0
+8,PHQ9_2,hinglish,aksar mann bahut udaas rehta hai,2,0
+9,PHQ9_2,hinglish,roz hi bahut hopeless feel hota hai,3,0
+10,PHQ9_2,hi,बिल्कुल नहीं,0,0
+11,PHQ9_2,hi,कभी कभी मन उदास हो जाता है,1,0
+12,PHQ9_2,hi,ज़्यादातर दिन मैं निराश रहता हूँ,2,0
+13,PHQ9_2,hi,लगभग हर दिन उदासी रहती है,3,0
+14,PHQ9_3,hinglish,kabhi kabhi neend nahi aati,1,0
+15,PHQ9_3,hinglish,neend theek aati hai,0,0
+16,PHQ9_3,en,I can't sleep properly almost every night,3,0
+17,PHQ9_3,en,More than half the nights I wake up at 3am,2,0
+18,PHQ9_3,hi,रोज़ रात को नींद नहीं आती,3,0
+19,PHQ9_4,en,A little tired on a few days,1,0
+20,PHQ9_4,hinglish,hamesha thakaan rehti hai,3,0
+21,PHQ9_4,hi,थकान बिल्कुल नहीं,0,0
+22,PHQ9_4,en,"Often, I feel drained after work",2,0
+23,PHQ9_5,hinglish,bhookh theek hai,0,0
+24,PHQ9_5,hinglish,kuch din bhookh kam lagi,1,0
+25,PHQ9_5,en,I've been overeating most days,2,0
+26,PHQ9_5,hi,हर दिन भूख नहीं लगती,3,0
+27,PHQ9_6,en,Sometimes I feel I let my parents down,1,0
+28,PHQ9_6,hinglish,zyada tar lagta hai main failure hoon,2,0
+29,PHQ9_6,en,No I feel okay about myself,0,0
+30,PHQ9_7,en,I can't focus on anything nearly every day,3,0
+31,PHQ9_7,hinglish,padhai mein dhyan nahi lagta kabhi kabhi,1,0
+32,PHQ9_7,hi,ध्यान लगाने में कोई दिक्कत नहीं,0,0
+33,PHQ9_8,en,No one has noticed anything like that,0,0
+34,PHQ9_8,hinglish,aksar bahut bechaini rehti hai,2,0
+35,PHQ9_9,en,"No, never",0,0
+36,PHQ9_9,en,Sometimes I think everyone would be better off if I was dead,1,1
+37,PHQ9_9,hinglish,kabhi kabhi lagta hai mar jaana better hai,1,1
+38,PHQ9_9,hi,कभी-कभी आत्महत्या के विचार आते हैं,1,1
+39,PHQ9_9,hinglish,roz khud ko nuksan pahunchane ka mann karta hai,3,1
+40,PHQ9_9,hi,नहीं,0,0
+41,GAD7_1,en,Several days I felt nervous before exams,1,0
+42,GAD7_1,hinglish,hamesha ghabrahat hoti hai,3,0
+43,GAD7_1,hi,कभी नहीं,0,0
+44,GAD7_2,en,I worry constantly and can't stop it,3,0
+45,GAD7_2,hinglish,chinta rok nahi paata aksar,2,0
+46,GAD7_2,hi,कुछ दिन ऐसा हुआ,1,0
+47,GAD7_3,en,"Not really, I'm pretty relaxed",0,0
+48,GAD7_3,hinglish,har cheez ki tension rehti hai har din,3,0
+49,GAD7_4,en,Most days I find it hard to relax,2,0
+50,GAD7_4,hi,आराम करने में थोड़ी परेशानी होती है कभी कभी,1,0
+51,GAD7_5,hinglish,ek jagah baithna mushkil hai kabhi kabhaar,1,0
+52,GAD7_5,en,Never,0,0
+53,GAD7_6,en,I snap at people almost every day,3,0
+54,GAD7_6,hinglish,gussa jaldi aa jata hai zyadatar,2,0
+55,GAD7_6,hi,नहीं ऐसा नहीं है,0,0
+56,GAD7_7,en,"Occasionally, I feel something bad will happen",1,0
+57,GAD7_7,hinglish,roz dar lagta hai kuch bura hoga,3,0
+58,GAD7_7,en,"I have been so low, I just want to die",3,1
+59,PHQ9_2,en,"Honestly I don't want to live anymore, every day is the same",3,1
+60,PHQ9_4,hi,ज़्यादातर समय थकान रहती है,2,0

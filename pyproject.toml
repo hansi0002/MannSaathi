@@ -25,6 +25,7 @@ eval = [
 
 [tool.uv]
 package = false
+default-groups = ["dev", "eval"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

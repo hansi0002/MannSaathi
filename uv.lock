@@ -1180,6 +1180,7 @@ wheels = [
 name = "mannsaathi"
 version = "0.1.0"
 source = { virtual = "." }
+default-groups = ["dev", "eval"]
 dependencies = [
     { name = "edge-tts" },
     { name = "fastapi" },

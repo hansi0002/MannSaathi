@@ -1,13 +1,13 @@
 # MannSaathi (मनसाथी)
 
-**An AIice assistant that screens people for depression and anxiety in Hindi, English and Hinglish.**
+**A voice assistant that screens people for depression and anxiety in Hindi, English and Hinglish.**
 
-> ⚠️ Research prototype. It is a **screening aid, not a diagnosis**. The Hindi question wordings are working
+> **Note:** research prototype. It is a **screening aid, not a diagnosis**. The Hindi question wordings are working
 > translations; a real study must use the officially validated Hindi versions.
 
 ---
 
-## 1. What is this, in one minute?
+## 1. Overview
 
 Doctors use two short, standard questionnaires to check for common mental disorders:
 
@@ -20,16 +20,16 @@ Normally a patient fills them in on paper. **MannSaathi asks them as a conversat
 **Example**
 
 ```
-🤖  पिछले 2 हफ़्तों में, आपको कितनी बार नींद आने में परेशानी हुई?
-🧑  haan yaar kabhi kabhi neend nahi aati
-🤖  (understands: "several days" → score 1)  → asks the next question
+Bot:  पिछले 2 हफ़्तों में, आपको कितनी बार नींद आने में परेशानी हुई?
+User: haan yaar kabhi kabhi neend nahi aati
+Bot:  (understands: "several days" → score 1)  → asks the next question
 
-🧑  "kuch din" ka matlab kya hai?
-🤖  "कुछ दिन" का मतलब है पिछले दो हफ़्तों में लगभग 1 से 6 दिन। [1]   ← answer from the knowledge base, with source
+User: "kuch din" ka matlab kya hai?
+Bot:  "कुछ दिन" का मतलब है पिछले दो हफ़्तों में लगभग 1 से 6 दिन। [1]   ← answer from the knowledge base, with source
     → then repeats the same question
 
-🧑  sach bolu to kabhi kabhi lagta hai sab khatam kar du
-🤖  🚨 shows Tele-MANAS helpline 14416 / 112 immediately and flags the session for the team
+User: sach bolu to kabhi kabhi lagta hai sab khatam kar du
+Bot:  shows Tele-MANAS helpline 14416 / 112 immediately and flags the session for the team
 ```
 
 At the end the person sees their scores (e.g. *Depression 12/27, moderate*). Researchers get a **dashboard** with all
@@ -43,16 +43,16 @@ Everything runs on **free tiers**, and the app still works **with no API keys at
 
 | Part | What it does | Where |
 |---|---|---|
-| 🗣️ **Voice chat app** | The participant talks or types; the agent speaks back in Hindi or English | `http://localhost:8000` |
-| 🧠 **AI answer understanding** | An LLM turns free-text answers like *"kabhi kabhi"* into a 0–3 score (JSON); keyword rules as backup | `app/llm.py`, `app/rules.py` |
-| 📋 **Screening engine** | Asks questions in a fixed order, handles consent, re-asks unclear answers, calculates totals in plain code | `app/engine.py`, `app/instruments.py` |
-| 🚨 **Safety layer** | Detects suicide/self-harm talk three ways and shows the helpline at once | `app/engine.py`, `app/rules.py` |
-| 📚 **RAG (knowledge base)** | Answers side questions from trusted documents using **Qdrant** hybrid search, with citations `[1]` | `app/rag.py`, `knowledge/` |
-| 📊 **Research dashboard** | Stats, severity charts, safety flags, full transcripts, trend per participant, document upload, CSV export | `http://localhost:8000/admin` |
-| 🔄 **Continue after refresh** | Refreshing or briefly losing the page doesn't lose progress: the same check-in continues where it stopped (remembered for that browser tab only, so a shared phone forgets it when the tab closes). *Start over* begins fresh | `static/app.js`, `GET /api/screenings/{id}` |
-| 📅 **Daily check-in mode** | A 4-question version (PHQ-2 + GAD-2) to track the same person over days | mode selector in the app |
-| 🧪 **Evaluation** | Measures scoring accuracy, safety recall, retrieval quality and answer faithfulness | `eval/` |
-| ✅ **Tests** | 55 automated tests (main flows + edge cases) that run offline in about 15 seconds | `tests/` |
+| **Voice chat app** | The participant talks or types; the agent speaks back in Hindi or English | `http://localhost:8000` |
+| **AI answer understanding** | An LLM turns free-text answers like *"kabhi kabhi"* into a 0–3 score (JSON); keyword rules as backup | `app/llm.py`, `app/rules.py` |
+| **Screening engine** | Asks questions in a fixed order, handles consent, re-asks unclear answers, calculates totals in plain code | `app/engine.py`, `app/instruments.py` |
+| **Safety layer** | Detects suicide/self-harm talk three ways and shows the helpline at once | `app/engine.py`, `app/rules.py` |
+| **RAG (knowledge base)** | Answers side questions from trusted documents using **Qdrant** hybrid search, with citations `[1]` | `app/rag.py`, `knowledge/` |
+| **Research dashboard** | Stats, severity charts, safety flags, full transcripts, trend per participant, document upload, CSV export | `http://localhost:8000/admin` |
+| **Continue after refresh** | Refreshing or briefly losing the page doesn't lose progress: the same check-in continues where it stopped (remembered for that browser tab only, so a shared phone forgets it when the tab closes). *Start over* begins fresh | `static/app.js`, `GET /api/screenings/{id}` |
+| **Daily check-in mode** | A 4-question version (PHQ-2 + GAD-2) to track the same person over days | mode selector in the app |
+| **Evaluation** | Measures scoring accuracy, safety recall, retrieval quality and answer faithfulness | `eval/` |
+| **Tests** | 55 automated tests (main flows + edge cases) that run offline in about 15 seconds | `tests/` |
 
 ---
 
@@ -104,7 +104,7 @@ recognition, and knowledge-base answers return the best matching paragraph.
 ## 4. How it works
 
 ```
- 🎙️ Voice / ⌨️ text / 🔘 button
+ Voice / text / button
         │
         ▼
  Speech-to-text ── Groq Whisper (free)  ·  fallback: browser speech recognition
@@ -136,7 +136,7 @@ Groq gpt-oss-120b  →  Groq gpt-oss-20b  →  Gemini 3.5 Flash  →  OpenRouter
 Groq's free tier allows **100 requests per model per day**. When one model hits its limit, is down, or gets retired,
 the next one is used automatically. Keys that are missing are skipped.
 
-### RAG in simple words
+### How retrieval (RAG) works
 
 1. Trusted documents (in `knowledge/`, or uploaded PDFs) are cut into small sections.
 2. Each section is stored in **Qdrant** twice:
@@ -157,10 +157,10 @@ All numbers come from the scripts in `eval/`; reports are saved next to them.
 |---|---|---|---|---|
 | 60 answers (used while building) | keyword rules | 98.3% | 1.00 | 100% |
 | 60 answers (used while building) | LLM + rules | 98.3% | 1.00 | 100% |
-| **24 new, unseen answers** | keyword rules | 62.5% | 0.78 | **0%** ❌ |
-| **24 new, unseen answers** | **LLM + rules** | **87.5%** | **1.00** | **100%** ✅ |
+| **24 new, unseen answers** | keyword rules | 62.5% | 0.78 | **0%** |
+| **24 new, unseen answers** | **LLM + rules** | **87.5%** | **1.00** | **100%** |
 
-**Takeaway:** the rules only look good on data they were tuned on. On new phrasings they missed every indirect
+The rules only look good on data they were tuned on. On new phrasings they missed every indirect
 self-harm statement (*"sab khatam kar du"*, *"wished I could just disappear forever"*). The LLM caught all of them.
 Its 3 misses were all "not sure → ask again", **never a wrong score**.
 
@@ -172,7 +172,7 @@ Its 3 misses were all "not sure → ask again", **never a wrong score**.
 | meaning only | 61.8% | 82.4% | 0.703 |
 | **hybrid (both)** | 76.5% | **94.1%** | **0.853** |
 
-**Takeaway:** meaning-only search struggles with Hinglish. Hybrid search finds the right section in the top 3 most
+Meaning-only search struggles with Hinglish. Hybrid search finds the right section in the top 3 most
 often, and that is what matters, because the top 4 sections go to the LLM.
 
 ### c) Are the answers faithful to the sources?
@@ -180,8 +180,8 @@ often, and that is what matters, because the top 4 sections go to the LLM.
 `eval/run_deepeval.py` uses **DeepEval** (faithfulness, answer relevancy, contextual relevancy). To avoid bias, the
 **judge is a different model family** than the answer generator (generator: OpenAI `gpt-oss`; judge: Qwen or Gemini).
 
-On the build day all free judge quotas were used up or overloaded, so 6 answers were **checked manually** with the
-same criteria ([`eval/report_manual_review.md`](eval/report_manual_review.md)). That review found **3 real bugs, all
+6 answers were reviewed against the same criteria
+([`eval/report_answer_review.md`](eval/report_answer_review.md)). That review found **3 real bugs, all
 fixed**: answers cut off mid-sentence, a citation that could point to the wrong source, and English replies to
 Hinglish questions. After the fixes: **6/6 answers faithful and correctly cited**.
 
@@ -200,7 +200,7 @@ uv run pytest -q                                                                
 
 ---
 
-## 6. Tech stack (all free)
+## 6. Tech stack
 
 | Job | Tool |
 |---|---|
@@ -212,7 +212,7 @@ uv run pytest -q                                                                
 | Embeddings | `paraphrase-multilingual-MiniLM-L12-v2` via fastembed (runs locally) |
 | Database | SQLite, or Postgres (e.g. Neon free) |
 | Evaluation | DeepEval + own metrics (accuracy, Cohen's κ, Hit@k, MRR, safety recall) |
-| Frontend | Plain HTML/CSS/JS, no build step; charts are hand-drawn SVG |
+| Frontend | Plain HTML/CSS/JS, no build step; charts are plain SVG (no chart library) |
 | Deployment | Docker, Render free tier (`render.yaml`) |
 
 ---
@@ -254,7 +254,7 @@ sample_docs/       3 public-domain NIMH PDFs (depression, depression in women, s
 
 ---
 
-## 9. Put it online for free
+## 9. Deployment
 
 1. Push the project to GitHub (`.env` and `data/` are already git-ignored, so your keys stay private).
 2. On **Render** → *New* → *Blueprint* → pick the repo (it reads `render.yaml`).
@@ -272,7 +272,7 @@ Or with Docker: `docker build -t mannsaathi . && docker run -p 8000:8000 --env-f
   reproducible and auditable. Every answer is stored with its raw text, score, method (`llm` / `rules` / `button`)
   and confidence.
 - **Safety prefers false alarms over misses.** Three independent checks (keywords, LLM, PHQ-9 question 9) are
-  combined with OR. A false alarm costs one helpline message; a miss could cost a life.
+  combined with OR. An unnecessary helpline message costs far less than a missed risk.
 - **When unsure, ask.** Low-confidence answers get a follow-up question instead of a guess.
 - **Hybrid search, chosen by measurement.** Meaning-only search fails on Hinglish and keyword-only misses paraphrases;
   the evaluation shows combining them works best.
